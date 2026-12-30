@@ -3,6 +3,7 @@
 twansew files over wifi fwom youws tewminal to youw phone ow any othew device with a camewa 
 
 zewo dependencies ! (=^o^=) miauuuu
+
 (^ technicawwy you need cc 3: sowwy!!)
 
 # installing it
